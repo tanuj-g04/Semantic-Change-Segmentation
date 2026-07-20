@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data — never commit large binary files
+*.pth
+*.tif
+*.tiff
+*.zip
+*.h5
+checkpoints/
+data/
+downloads/
+
+# Kaggle/Colab artifacts
+/kaggle/
+/tmp/
+outputs/
+
+# Secrets
+.env
+*_token*
+*_secret*
+kaggle.json
